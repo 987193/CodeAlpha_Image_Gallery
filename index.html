@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image gellery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=WindSong:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+
+
+<body>
+    <header>
+  <div class="head">
+    
+    <h1 class="imageGellery">Image Gallery</h1>
+
+   
+    <div class="right-controls">
+      <!-- Filter buttons for desktop screen -->
+      <div class="filterBtn">
+        <button class="btn active" data-filter="All">All</button>
+        <button class="btn" data-filter="Car">Car</button>
+        <button class="btn" data-filter="Food">Food</button>
+        <button class="btn" data-filter="Nature">Nature</button>
+        <button class="btn" data-filter="Bike">Bike</button>
+      </div>
+
+      <!--Theme button -->
+      <button class="theme-btn">
+        <img src="img/theme/bmwtheme.png" alt="theme toggle">
+      </button>
+    </div>
+
+    <!--  Filter dropdown for Mobile onlyy -->
+    <div class="mobile-top-controls">
+    <div class="filterDropdown">
+      <select id="categorySelect">
+        <option value="All">All</option>
+        <option value="Car">Car</option>
+        <option value="Food">Food</option>
+        <option value="Nature">Nature</option>
+        <option value="Bike">Bike</option>
+      </select>
+    </div>
+
+    <button class="theme-btn">
+      <img src="img/theme/bmwtheme.png" alt="theme toggle">
+    </button>
+</div>
+
+  </div>
+</header>
+
+
+
+
+    <!-- img -->
+    <div class="size">
+        <div class="gellery-item" data-category="Car">
+            <img src="img/bmw/360_F_420384111_5fzxWlWxvB7bg5BROxfKdBbgBYB2TwGP.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Car">
+            <img src="img/bmw/360_F_435924070_A2n5ZyQUF7nCRsYZj6SX1SAYOn5sggFh.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Car">
+            <img src="img/bmw/a-racing-blue-sedan-circling-in-the-forest-during-autumn-generated-by-ai-photo.jpg"
+                alt="">
+        </div>
+        <div class="gellery-item" data-category="Car">
+            <img src="img/bmw/bmw-3-0-csl-mi-05.jpg.avif" alt="">
+        </div>
+        <div class="gellery-item" data-category="Car">
+            <img src="img/bmw/closeup-view-of-car-front-headlight-showcasing-modern-design-and-highend-automotive-craftsmanship-against-a-dark-background-photo.jpeg"
+                alt="">
+        </div>
+        <div class="gellery-item" data-category="Car">
+            <img src="img/bmw/istockphoto-1435226078-612x612.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Car">
+            <img src="img/bmw/pexels-trace-707046.jpg" alt="">
+        </div>
+
+
+        <!-- bmw end -->
+        <!-- royal enfield start -->
+
+        <div class="gellery-item" data-category="Bike">
+            <img src="img/royal enflied/meteor-350-motorcycle-listing.png.avif" alt="">
+        </div>
+        <div class="gellery-item" data-category="Bike">
+            <img src="img/royal enflied/new-himalayan-motorcycle-listing.jpg.avif" alt="">
+        </div>
+        <div class="gellery-item" data-category="Bike">
+            <img src="img/royal enflied/pexels-matheus-triaquim-118638681-10155606.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Bike">
+            <img src="img/royal enflied/loader-1.jpg.webp" alt="">
+        </div>
+        <div class="gellery-item" data-category="Bike">
+            <img src="img/royal enflied/meteor-350-motorcycle-listing.png.avif" alt="">
+        </div>
+        <div class="gellery-item" data-category="Bike">
+            <img src="img/royal enflied/new-himalayan-motorcycle-listing.jpg.avif" alt="">
+        </div>
+        <div class="gellery-item" data-category="Bike">
+            <img src="img/royal enflied/pexels-matheus-triaquim-118638681-10155606.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Bike">
+            <img src="img/royal enflied/Royal_Enfield_Goan_Classic_350_Unveiled_carandbike_edited_1_8a483ec99b.jpg"
+                alt="">
+        </div>
+        <div class="gellery-item" data-category="Bike">
+            <img src="img/royal enflied/royal-enfield-hd-350-black-fzhu19fxeajwwq03.jpg" alt="">
+        </div>
+
+        <!-- bike end -->
+
+        <!-- kashmir start -->
+
+        <div class="gellery-item" data-category="Nature">
+            <img src="img/kashmir/_86667499_kashmir_women_g.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Nature">
+            <img src="img/kashmir/5_4_d115f28046.webp" alt="">
+        </div>
+        <div class="gellery-item" data-category="Nature">
+            <img src="img/kashmir/384e10f39ebc6fab9b991467541ce8ed-dal-lake.jpg.avif" alt="">
+        </div>
+        <div class="gellery-item" data-category="Nature">
+            <img src="img/kashmir/images-1.jpeg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Nature">
+            <img src="img/kashmir/images.jpeg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Nature">
+            <img src="img/kashmir/kashmir-culture.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Nature">
+            <img src="img/kashmir/kashmir-thumbnail2.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Nature">
+            <img src="img/kashmir/Kashmir-Tourism-Best-of-Kashmir.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Nature">
+            <img src="img/kashmir/Shikara-boats-floating-on-Dal-Lake.jpg" alt="">
+        </div>
+
+        <div class="gellery-item" data-category="Nature">
+            <img src="img/kashmir/sonmarg-kashmir-2.jpg" alt="">
+        </div>
+
+        <!-- kashmir endes here -->
+
+        <!-- food start -->
+
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/AR-238891-Grilled-Cheese-Sandwich-beauty-4x3-362f705972e64a948b7ec547f7b2a831.jpg"
+                alt="">
+        </div>
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/Aubergine-and-sesame-dan-dan-style-noodles-36ab6a2.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/clay-pots-ginger-crispy-rice-with-salmon-and-bok-choy-FT-RECIPE0320-7c3ef78ff90848c793cbcb953a0aee5b.jpg"
+                alt="">
+        </div>
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/lentil_curry_1705588284685_1705588295018.jpg.webp" alt="">
+        </div>
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/One-Skillet-Quinoa-with-Black-Beans-2000-98a43445a6684f75b12c8a81fdfe6a9b.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/pork-stir-fry-one-dish-kitchen-3000-square.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/recipes-for-one-easy-microwave-scrambled-egg-cup-recipes.jpg.webp" alt="">
+        </div>
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/recipes-for-one-shakshuka-hominy-feta.jpg.webp" alt="">
+        </div>
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/scallops.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/Single-Food-Salad-1-scaled.jpg" alt="">
+        </div>
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/rapti-momos-and-tea-and-chinese-stall-noida-momos-centres-EHyQbVlJMR.jpg.avif" alt="">
+        </div>
+        <div class="gellery-item" data-category="Food">
+            <img src="img/food/92724877_1374733866068943_3675223503964995584_n.jpg" alt="">
+        </div>
+
+
+
+
+
+    </div>
+   <div id="imageModal" class="modal">
+  <span class="close">&times;</span>
+  <img id="modelling" class="modal-content" alt="">
+
+
+  <button class="nav-btn prev">&#10094;</button>
+  <button class="nav-btn next">&#10095;</button>
+</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

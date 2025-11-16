@@ -1,0 +1,314 @@
+/* 🌍 Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🌙 Light & Dark Theme */
+body {
+  background-color: #fff;
+  color: #000;
+  font-family: "Poppins", sans-serif;
+  transition: background-color 0.4s, color 0.4s;
+}
+
+body.dark {
+  background-color: #121212;
+  color: #fff;
+}
+
+/* 🧠 Dark Mode Adjustments */
+body.dark .btn {
+  background: #333;
+  color: #fff;
+}
+
+body.dark .btn:hover {
+  background: #555;
+}
+
+body.dark .head {
+  background: #1e1e1e;
+  border-bottom: 1px solid #333;
+}
+
+/* 🧭 Header */
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+  transition: background 0.4s;
+}
+
+.imageGellery {
+  font-family: "WindSong", cursive;
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #333;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+body.dark .imageGellery {
+  color: #fff !important;
+}
+
+.right-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* 🎛️ Filter Buttons */
+.filterBtn {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.btn:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+.btn.active {
+  background: #004494;
+  transform: scale(1.05);
+}
+
+/* ☀️ Theme Button */
+.theme-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.theme-btn img {
+  width: 35px;
+  transition: transform 0.6s ease;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+/* 🖼️ Gallery Grid */
+.size {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 15px;
+  padding: 25px;
+}
+
+.size img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+}
+
+.size img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* 🎞️ Modal */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  transition: opacity 0.4s ease;
+}
+
+.modal-content {
+  max-width: 90%;
+  max-height: 85%;
+  border-radius: 12px;
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.modal-content.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 35px;
+  color: white;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close:hover {
+  color: #ff5555;
+}
+
+/* ⬅️➡️ Navigation Buttons */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  border: none;
+  font-size: 30px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.nav-btn:hover {
+  background: rgba(0,0,0,0.8);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.prev { left: 20px; }
+.next { right: 20px; }
+
+/* 🪟 Dropdown (Mobile) */
+.filterDropdown {
+  display: none;
+  text-align: center;
+}
+
+.filterDropdown select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #007bff;
+  background: #007bff;
+  color: white;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+
+.filterDropdown select:hover {
+  background-color: #0056b3;
+}
+body.modal-open {
+  overflow: hidden;
+  height: 100vh;
+}
+.mobile-top-controls{
+  display: none;
+}
+
+
+/* 📱 Responsive (Mobile) */
+@media (max-width: 768px) {
+  .head {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+  }
+
+  .imageGellery {
+    font-size: 26px;
+  }
+
+  .filterBtn {
+    display: none;
+  }
+
+  .filterDropdown {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+  }
+
+  .filterDropdown select {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .right-controls {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .theme-btn img {
+    width: 30px;
+  }
+
+  .size {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .size img {
+    height: 180px;
+  }
+
+  .nav-btn {
+    font-size: 24px;
+    padding: 8px 10px;
+  }
+  .mobile-top-controls{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+
+
+
+  }
+.filterDropdown{
+  display: block;
+  flex:1;
+}
+.filterDropdown select{
+  width: 100%;
+}
+.theme-btn{
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  
+}
+.right-controls{
+  
+  display: none
+}
+
+
+
+
+
+}
